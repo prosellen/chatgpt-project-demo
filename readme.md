@@ -51,7 +51,7 @@ You will need a ChatGPT account with an active subscription plan that supports p
 
 Both instructions and files will become context and will be reused in all chats of the project.
 
-## 1. Run a basic overciew of the documents
+## 1. Run a basic overview of the documents
 
 To get a general overview, open a new chat in the "Animal Wellfare" project created earlier.
 Then, run these prompts to gather a get an overview of the project.
